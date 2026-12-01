@@ -1,5 +1,5 @@
-import { FileText, Mail, LayoutDashboard, ClipboardList, BarChart3, ChartGantt, Workflow, Globe } from "lucide-react"
-import { useT, useI18nStore, type TranslationKey } from "./lib/i18n"
+import { FileText, Mail, LayoutDashboard, ClipboardList, BarChart3, ChartGantt, Workflow, Globe } from 'lucide-react'
+import { useT, useI18nStore, type TranslationKey } from './lib/i18n'
 
 const iconMap = {
   FileText,
@@ -21,60 +21,60 @@ function App() {
 
   const tools: { icon: IconName; nameKey: TranslationKey; subdomain: string; descKey: TranslationKey; statusKey: TranslationKey }[] = [
     {
-      icon: "FileText",
-      nameKey: "site.tool.docs.name",
-      subdomain: "docs.ohmy.lat",
-      descKey: "site.tool.docs.desc",
-      statusKey: "site.status.live",
+      icon: 'FileText',
+      nameKey: 'site.tool.docs.name',
+      subdomain: 'docs.ohmy.lat',
+      descKey: 'site.tool.docs.desc',
+      statusKey: 'site.status.live',
     },
     {
-      icon: "Mail",
-      nameKey: "site.tool.mail.name",
-      subdomain: "mail.ohmy.lat",
-      descKey: "site.tool.mail.desc",
-      statusKey: "site.status.live",
+      icon: 'Mail',
+      nameKey: 'site.tool.mail.name',
+      subdomain: 'mail.ohmy.lat',
+      descKey: 'site.tool.mail.desc',
+      statusKey: 'site.status.live',
     },
     {
-      icon: "LayoutDashboard",
-      nameKey: "site.tool.grid.name",
-      subdomain: "grid.ohmy.lat",
-      descKey: "site.tool.grid.desc",
-      statusKey: "site.status.live",
+      icon: 'LayoutDashboard',
+      nameKey: 'site.tool.grid.name',
+      subdomain: 'grid.ohmy.lat',
+      descKey: 'site.tool.grid.desc',
+      statusKey: 'site.status.live',
     },
     {
-      icon: "ClipboardList",
-      nameKey: "site.tool.forms.name",
-      subdomain: "forms.ohmy.lat",
-      descKey: "site.tool.forms.desc",
-      statusKey: "site.status.live",
+      icon: 'ClipboardList',
+      nameKey: 'site.tool.forms.name',
+      subdomain: 'forms.ohmy.lat',
+      descKey: 'site.tool.forms.desc',
+      statusKey: 'site.status.live',
     },
     {
-      icon: "BarChart3",
-      nameKey: "site.tool.charts.name",
-      subdomain: "charts.ohmy.lat",
-      descKey: "site.tool.charts.desc",
-      statusKey: "site.status.live",
+      icon: 'BarChart3',
+      nameKey: 'site.tool.charts.name',
+      subdomain: 'charts.ohmy.lat',
+      descKey: 'site.tool.charts.desc',
+      statusKey: 'site.status.live',
     },
     {
-      icon: "ChartGantt",
-      nameKey: "site.tool.gantt.name",
-      subdomain: "gantt.ohmy.lat",
-      descKey: "site.tool.gantt.desc",
-      statusKey: "site.status.live",
+      icon: 'ChartGantt',
+      nameKey: 'site.tool.gantt.name',
+      subdomain: 'gantt.ohmy.lat',
+      descKey: 'site.tool.gantt.desc',
+      statusKey: 'site.status.live',
     },
     {
-      icon: "Workflow",
-      nameKey: "site.tool.diagrams.name",
-      subdomain: "diagrams.ohmy.lat",
-      descKey: "site.tool.diagrams.desc",
-      statusKey: "site.status.live",
+      icon: 'Workflow',
+      nameKey: 'site.tool.diagrams.name',
+      subdomain: 'diagrams.ohmy.lat',
+      descKey: 'site.tool.diagrams.desc',
+      statusKey: 'site.status.live',
     },
     {
-      icon: "Globe",
-      nameKey: "site.tool.site.name",
-      subdomain: "ohmy.lat",
-      descKey: "site.tool.site.desc",
-      statusKey: "site.status.portal",
+      icon: 'Globe',
+      nameKey: 'site.tool.site.name',
+      subdomain: 'ohmy.lat',
+      descKey: 'site.tool.site.desc',
+      statusKey: 'site.status.portal',
     },
   ]
 
@@ -89,13 +89,9 @@ function App() {
           <img src="/Banner_OhMy_Alt.png" alt={t('site.logo.alt')} className="w-full" />
         </div>
 
-        <h1 className="font-header text-4xl md:text-5xl text-primary leading-tight mb-3">
-          {t('site.title')}
-        </h1>
+        <h1 className="font-header text-4xl md:text-5xl text-primary leading-tight mb-3">{t('site.title')}</h1>
 
-        <p className="font-body text-text/70 max-w-md text-center leading-relaxed text-base mb-12">
-          {t('site.subtitle')}
-        </p>
+        <p className="font-body text-text/70 max-w-md text-center leading-relaxed text-base mb-12">{t('site.subtitle')}</p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 w-full max-w-5xl">
           {tools.map((tool) => {
@@ -110,12 +106,8 @@ function App() {
               >
                 <Icon className="w-6 h-6 text-primary" strokeWidth={1.5} />
                 <div className="flex flex-col gap-1">
-                  <h3 className="font-header text-lg text-primary group-hover:text-primary/90 transition-colors">
-                    {t(tool.nameKey)}
-                  </h3>
-                  <p className="font-body text-sm text-text/60 leading-relaxed">
-                    {t(tool.descKey)}
-                  </p>
+                  <h3 className="font-header text-lg text-primary group-hover:text-primary/90 transition-colors">{t(tool.nameKey)}</h3>
+                  <p className="font-body text-sm text-text/60 leading-relaxed">{t(tool.descKey)}</p>
                 </div>
                 <span className="font-mono text-[10px] tracking-wider uppercase text-primary/40 border border-primary/10 rounded-full px-2.5 py-0.5 mt-auto">
                   {t(tool.statusKey)}
@@ -149,9 +141,7 @@ function App() {
         </a>
       </main>
 
-      <footer className="relative z-10 text-center py-6 font-mono text-xs text-text/25 tracking-wide">
-        {t('site.footer')}
-      </footer>
+      <footer className="relative z-10 text-center py-6 font-mono text-xs text-text/25 tracking-wide">{t('site.footer')}</footer>
     </div>
   )
 }
