@@ -1,18 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=DM+Serif+Text:ital@0;1&display=swap');
-@import "tailwindcss";
-
-
+@import 'tailwindcss';
 
 @theme {
-  --color-primary: #BDE8F5;
-  --color-secondary: #1C4D8D;
-  --color-background: #0F2854;
-  --color-text: #4988C4;
+  --color-primary: #bde8f5;
+  --color-secondary: #1c4d8d;
+  --color-background: #0f2854;
+  --color-text: #4988c4;
 
   --font-header: 'DM Serif Display', sans-serif;
   --font-subheader: 'DM Serif Text', serif;
   --font-body: 'DM Sans', monospace;
   --font-mono: 'DM Mono', monospace;
-
 }
-
