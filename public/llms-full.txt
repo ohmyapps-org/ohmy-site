@@ -1,0 +1,51 @@
+# OhMy — full suite reference
+
+> The landing page and portal for the OhMy suite: local-first, browser-only tools for students and professionals. No account required, no backend.
+
+Source: https://ohmy.lat/ — generated from the site's own content. Summary version: https://ohmy.lat/llms.txt
+
+OhMy is a collection of thoughtful tools for modern creators. Every product runs entirely in the browser (or with a small optional server for OAuth) and stores its data locally — no sign-up, no upload of your work to a third party. The suite is developed by the OhMy team under WeFaber (https://wefaber.net) and published on GitHub at https://github.com/ohmyapps-org.
+
+The portal at https://ohmy.lat/ presents each product in the suite as a card that links out to its subdomain, with an English/Spanish language toggle. Site title: OhMy! Suite.
+
+## Products
+
+### OhMyDocs — https://docs.ohmy.lat
+Local-first document editor with editorial-grade output, block composition, Markdown round-trip and custom branding profiles. Write, brand, and export beautiful documents.
+
+### OhMyMail — https://mail.ohmy.lat
+Email template composer. Markdown in, branded HTML out. Design transactional emails with live preview.
+
+### OhMyGrid — https://grid.ohmy.lat
+Visual bento-grid designer. Exports React TSX or standalone HTML. Drag-and-drop layouts with brand tokens.
+
+### OhMyForms — https://forms.ohmy.lat
+Browser-only form builder with a drag-and-drop editor and per-form response tables. Collect responses client-side. No account required.
+
+### OhMyCharts — https://charts.ohmy.lat
+Scrum burndown calculator with four input modes. Interactive charts and analytics for visualizing data.
+
+### OhMyGantt — https://gantt.ohmy.lat
+Gantt timelines from GitHub Projects v2, Trello boards or manual task lists. Project planning on interactive Gantt timelines.
+
+### OhMyDiagrams — https://diagrams.ohmy.lat
+Visual UML 2.5 use-case diagram editor with a validation checklist evaluated live on the canvas. Live validation as you draw use-case diagrams.
+
+### OhMy Site — https://ohmy.lat
+The landing page and portal for the OhMy suite. This is where you are now: a single page presenting every product as a card that links to its subdomain, with an English/Spanish language toggle.
+
+## How OhMy works
+
+- Browser-first: the tools run in the browser, so your work stays on your device.
+- No sign-up: there is no account to create and no backend to trust with your content.
+- Local data: documents, forms, layouts and timelines are stored locally rather than uploaded to a third party.
+- Small, focused tools: each product does one job well and lives on its own subdomain.
+- Bilingual portal: the site offers an English/Spanish language toggle and persists the chosen locale in the browser.
+- Open source: the suite is published under Apache-2.0 at https://github.com/ohmyapps-org.
+
+## Contact
+
+- Site: https://ohmy.lat/
+- Email: hola@wefaber.net
+- GitHub: https://github.com/ohmyapps-org
+- Organization: OhMy (part of WeFaber, https://wefaber.net)
