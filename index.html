@@ -2,7 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OhMy: local-first productivity tools, no account</title>
     <meta
@@ -21,13 +24,24 @@
       content="Browser-only tools for documents, email templates, forms, grids, charts, Gantt and UML diagrams. No sign-up, your data stays local."
     />
     <meta property="og:url" content="https://ohmy.lat/" />
-    <meta property="og:image" content="https://ohmy.lat/Banner_OhMy_Alt.png" />
+    <meta property="og:image" content="https://ohmy.lat/og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="OhMy! Suite — local-first browser tools for documents, email templates, forms, grids, charts, Gantt and UML diagrams"
+    />
     <meta property="og:locale" content="en_US" />
     <meta property="og:locale:alternate" content="es_ES" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="OhMy: local-first productivity tools, no account" />
     <meta name="twitter:description" content="Browser-only tools for documents, email templates, forms, grids, charts, Gantt and UML diagrams. No sign-up." />
-    <meta name="twitter:image" content="https://ohmy.lat/Banner_OhMy_Alt.png" />
+    <meta name="twitter:image" content="https://ohmy.lat/og.png" />
+    <meta
+      name="twitter:image:alt"
+      content="OhMy! Suite — local-first browser tools for documents, email templates, forms, grids, charts, Gantt and UML diagrams"
+    />
 
     <!-- Structured data for search and answer engines. %BUILD_DATE% is filled by scripts/prerender.ts. -->
     <script type="application/ld+json">
@@ -45,12 +59,21 @@
             "parentOrganization": { "@type": "Organization", "name": "WeFaber", "url": "https://wefaber.net" }
           },
           {
+            "@type": "Person",
+            "@id": "https://ohmy.lat/#person",
+            "name": "Facundo Presa",
+            "url": "https://facupresa.com/",
+            "sameAs": ["https://github.com/fakusys", "https://facupresa.com/", "https://x.com/faku_sys"],
+            "worksFor": { "@type": "Organization", "name": "WeFaber", "url": "https://wefaber.net" }
+          },
+          {
             "@type": "WebSite",
             "@id": "https://ohmy.lat/#website",
             "url": "https://ohmy.lat/",
             "name": "OhMy",
             "inLanguage": ["en", "es"],
             "publisher": { "@id": "https://ohmy.lat/#org" },
+            "author": { "@id": "https://ohmy.lat/#person" },
             "dateModified": "%BUILD_DATE%"
           },
           {
